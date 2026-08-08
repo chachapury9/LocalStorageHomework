@@ -1,0 +1,19 @@
+{
+  "name": "json-hell",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "scripts": {
+    "start": "parcel ./task1/index.html"
+  },
+  "dependencies": {
+    "handlebars": "^4.7.9",
+    "i": "^0.3.7",
+    "npm": "^11.19.0"
+  },
+  "devDependencies": {
+    "@parcel/transformer-inline-string": "^2.16.4",
+    "parcel": "^2.16.4"
+  }
+}

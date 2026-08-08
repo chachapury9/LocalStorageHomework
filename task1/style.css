@@ -1,0 +1,90 @@
+body {
+  font-family: "Tiny5";
+  outline: 0;
+}
+
+.form-input {
+  font-family: "Tiny5";
+  width: 100px;
+  background-color: transparent;
+  border-color: black;
+  margin-bottom: 10px;
+  border-style: solid;
+}
+
+#saveBtn {
+  background-color: transparent;
+  font-family: "Tiny5";
+  border-style: solid;
+}
+
+.container {
+  max-width: 130px;
+  background: rgb(177, 220, 119);
+  padding: 20px;
+  border-radius: 8px;
+  border: 0.5px solid rgb(0, 0, 0);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.top-kogane {
+  position: absolute;
+  top: -80px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 300px;
+}
+
+.bottom-kogane {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 300px;
+}
+
+.bookmarkTitle {
+  text-align: center;
+}
+
+#bookmarkInput {
+  font-family: "Tiny5";
+  width: 100px;
+  background-color: transparent;
+  border-color: black;
+  margin-bottom: 10px;
+  border-style: solid;
+}
+
+#addBookmarkBtn {
+  background-color: transparent;
+  font-family: "Tiny5";
+  border-style: solid;
+}
+
+#bookmarkList {
+  list-style: none;
+  padding-left: 0px;
+}
+
+.bookmarkItem {
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bookmarkItem > a {
+  display: inline-block;
+  width: 100px;
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.delete-btn {
+  background-color: transparent;
+  border-style: solid;
+}
